@@ -1,0 +1,4 @@
+channel,last_touch_conversions,first_touch_conversions,linear_conversions,last_touch_revenue,first_touch_revenue,linear_revenue,markov_weight,markov_conversions,markov_revenue
+Referral,176.0,163.0,169.16666666666669,12432.0,11543.0,11923.833333333334,0.5,104.0,7309.5
+Direct/Other,32.0,45.0,38.833333333333336,2187.0,3076.0,2695.166666666667,0.5,104.0,7309.5
+Organic Search,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
